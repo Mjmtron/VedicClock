@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_navy">#0A0E27</color>
+    <color name="surface_navy">#111739</color>
+    <color name="primary_gold">#FFD700</color>
+    <color name="accent_cyan">#4ECDC4</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#888888</color>
+    <color name="nakshatra_highlight">#FF5252</color>
+</resources>

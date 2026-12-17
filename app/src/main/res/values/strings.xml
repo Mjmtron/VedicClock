@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Vedic Clock</string>
+    <string name="tagline">वेदिक समय</string>
+
+    <string name="tab_time">TIME</string>
+    <string name="tab_calendar">CALENDAR</string>
+    <string name="tab_converter">CONVERTER</string>
+
+    <string name="loka_selector_title">Select Loka</string>
+    <string name="loka_changed">Loka changed to %1$s — clock speed ×%2$s</string>
+
+    <string name="panchang_title">Today\'s Panchangam</string>
+    <string name="nakshatra_wheel_title">Nakshatra Chakra</string>
+    <string name="festival_calendar_title">Festival Calendar</string>
+    <string name="historical_converter_title">Historical Tithi Converter</string>
+
+    <string name="widget_description">Shows today\'s Tithi, Nakshatra, Maas, and Moon phase on your home screen. Compact by default, expands with resizing.</string>
+</resources>
